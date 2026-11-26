@@ -1,0 +1,1314 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "tailwindcss";
+
+:root {
+  --green: #123d2e;
+  --dark-green: #0b291f;
+  --red: #b63d42;
+  --gold: #d6b46b;
+  --cream: #f8f5ed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: #23362d;
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  height: 76px;
+  background: var(--dark-green);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+  color: white;
+}
+
+.brand {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.nav-link {
+  color: white;
+  font-size: 14px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 570px;
+  padding: 90px 10%;
+  background:
+    radial-gradient(ellipse at 80% 50%, #245640 0%, transparent 45%),
+    var(--green);
+  color: #f8f5ed;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 650px;
+  z-index: 2;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.13;
+  font-weight: 500;
+  margin: 24px 0;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero-description {
+  color: #d4e0d8;
+  line-height: 1.8;
+  max-width: 440px;
+  font-size: 16px;
+}
+
+.primary-button {
+  display: inline-flex;
+  gap: 20px;
+  align-items: center;
+  background: var(--gold);
+  color: #173728;
+  padding: 16px 24px;
+  border-radius: 5px;
+  margin-top: 25px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.primary-button:hover {
+  background: #f0d28e;
+  transform: translateY(-2px);
+}
+
+.hero-note {
+  margin-top: 28px;
+  font-size: 12px;
+  color: #c7d4ca;
+}
+
+.hero-decoration {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  flex-shrink: 0;
+}
+
+.tree {
+  font-size: 145px;
+  position: absolute;
+  bottom: 20px;
+  left: 65px;
+}
+
+.gift-box {
+  position: absolute;
+  font-size: 85px;
+  right: 0;
+  bottom: 5px;
+  z-index: 2;
+}
+
+.ornament {
+  position: absolute;
+  color: var(--gold);
+}
+
+.ornament-one {
+  font-size: 65px;
+  top: 5px;
+  left: 40px;
+}
+
+.ornament-two {
+  font-size: 45px;
+  top: 65px;
+  right: 15px;
+}
+
+.ornament-three {
+  font-size: 35px;
+  bottom: 100px;
+  left: 5px;
+}
+
+/* FEATURES */
+
+.features {
+  padding: 85px 9%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-heading h2,
+.closing h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: var(--green);
+  margin: 15px 0;
+}
+
+.section-heading p,
+.feature-card p {
+  color: #68766e;
+  line-height: 1.8;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  background: white;
+  border: 1px solid #e8e3d7;
+  border-radius: 10px;
+  padding: 35px 28px;
+  transition: 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #17372812;
+}
+
+.feature-icon {
+  font-size: 38px;
+}
+
+.feature-card h3 {
+  color: var(--green);
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+  background: var(--dark-green);
+  color: #fff;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.countdown-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 5vw, 54px);
+  margin: 15px 0 10px;
+}
+
+.countdown-section > p {
+  color: #d4e0d8;
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 150px));
+  justify-content: center;
+  gap: 18px;
+  margin: 45px auto 30px;
+}
+
+.countdown-unit {
+  background: #1b503b;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  padding: 25px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.countdown-number {
+  color: #e8c77d;
+  font-size: clamp(32px, 5vw, 58px);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-label {
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.countdown-deadline {
+  color: #e8c77d;
+  font-weight: 600;
+}
+
+.countdown-closed {
+  background: var(--dark-green);
+  color: #e8c77d;
+  text-align: center;
+  padding: 70px 20px;
+  font-size: 25px;
+}
+
+.countdown-loading {
+  background: var(--dark-green);
+  color: white;
+  padding: 60px;
+  text-align: center;
+}
+
+/* CLOSING AND FOOTER */
+
+.closing {
+  background: #eee8d9;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.closing > span {
+  font-size: 30px;
+}
+
+.closing p {
+  color: #68766e;
+}
+
+footer {
+  background: var(--dark-green);
+  color: #e7e5d9;
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 9%;
+  font-size: 12px;
+}
+
+footer span:first-child {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 0 6%;
+  }
+
+  .hero {
+    padding: 75px 7%;
+    min-height: auto;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-description {
+    margin: auto;
+  }
+
+  .hero-decoration {
+    margin-top: 35px;
+    transform: scale(0.85);
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features {
+    padding: 65px 7%;
+  }
+
+  .section-heading h2,
+  .closing h2 {
+    font-size: 30px;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .countdown-grid {
+    grid-template-columns: repeat(2, minmax(0, 130px));
+  }
+}
+
+/* =================================
+   CHRISTMAS FLIP COUNTDOWN
+================================= */
+
+.countdown-section {
+  padding: 100px 5%;
+  background: radial-gradient(
+    ellipse at top,
+    #1c4b37,
+    #09281e 75%
+  );
+  overflow: hidden;
+}
+
+.countdown-section h2 {
+  font-size: clamp(38px, 6vw, 65px);
+  margin: 20px 0;
+}
+
+.flip-clock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 55px auto 40px;
+}
+
+.flip-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.flip-digits {
+  display: flex;
+  gap: 8px;
+}
+
+.flip-digit {
+  position: relative;
+  width: clamp(40px, 8vw, 110px);
+  height: clamp(65px, 12vw, 155px);
+  background: linear-gradient(
+    to bottom,
+    #24513d 49.5%,
+    #102e22 50%,
+    #193e2d 51%
+  );
+  border: 1px solid #a88a4e;
+  border-radius: 10px;
+  color: #e8c77d;
+  font-size: clamp(38px, 8vw, 110px);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 500px;
+  overflow: hidden;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+.flip-digit::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #09281e;
+  z-index: 3;
+}
+
+.flip-animation {
+  animation: flipDown 0.5s ease-out;
+  transform-origin: center;
+}
+
+@keyframes flipDown {
+  0% {
+    transform: rotateX(-90deg);
+    filter: brightness(0.6);
+  }
+
+  100% {
+    transform: rotateX(0deg);
+    filter: brightness(1);
+  }
+}
+
+.flip-label {
+  color: #e5d6b5;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.countdown-deadline {
+  color: #e8c77d;
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-top: 35px;
+}
+
+/* Mobile countdown */
+
+@media (max-width: 700px) {
+  .flip-clock {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 340px;
+    gap: 30px 15px;
+  }
+
+  .flip-digit {
+    width: 60px;
+    height: 85px;
+    font-size: 55px;
+  }
+
+  .flip-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .countdown-section {
+    padding: 70px 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-animation {
+    animation: none;
+  }
+}
+
+/* =================================
+   LUXURY RSVP PAGE
+================================= */
+
+.rsvp-page {
+  min-height: 100vh;
+  background: #0b291f;
+}
+
+.rsvp-hero {
+  text-align: center;
+  padding: 85px 20px 65px;
+  background: radial-gradient(
+    ellipse at top,
+    #24523c,
+    #0b291f 75%
+  );
+  color: #f8f5ed;
+}
+
+.rsvp-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(45px, 7vw, 85px);
+  font-weight: 500;
+  line-height: 1.12;
+  margin: 25px 0;
+}
+
+.rsvp-hero h1 span {
+  color: #d6b46b;
+  font-style: italic;
+}
+
+.rsvp-hero p {
+  max-width: 480px;
+  margin: 25px auto;
+  color: #c6d4ca;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.rsvp-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  color: #d6b46b;
+  margin-top: 35px;
+}
+
+.rsvp-divider span {
+  width: 70px;
+  height: 1px;
+  background: #d6b46b;
+  opacity: 0.6;
+}
+
+.rsvp-form-section {
+  padding: 0 20px 65px;
+}
+
+.rsvp-form {
+  max-width: 620px;
+  margin: 0 auto;
+  background: #f8f5ed;
+  border: 1px solid #d6b46b;
+  border-radius: 8px;
+  padding: 50px;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.3);
+}
+
+.rsvp-eyebrow {
+  color: #92743b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.rsvp-form h2 {
+  font-family: 'Playfair Display', serif;
+  color: #123d2e;
+  font-size: 38px;
+  font-weight: 500;
+  margin: 14px 0;
+}
+
+.rsvp-description {
+  color: #68766e;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.rsvp-field {
+  margin-bottom: 25px;
+}
+
+.rsvp-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #123d2e;
+  margin-bottom: 10px;
+}
+
+.rsvp-field input,
+.rsvp-field select {
+  width: 100%;
+  background: #fffdf8;
+  border: 1px solid #d8d2c3;
+  border-radius: 5px;
+  padding: 16px;
+  color: #123d2e;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.rsvp-field input:focus,
+.rsvp-field select:focus {
+  border-color: #b89a58;
+  box-shadow: 0 0 0 3px #d6b46b20;
+}
+
+.rsvp-field input::placeholder {
+  color: #9b9e95;
+}
+
+.rsvp-field small {
+  display: block;
+  font-size: 11px;
+  color: #7b847b;
+  margin-top: 8px;
+  line-height: 1.6;
+}
+
+.gift-section {
+  border-top: 1px solid #d8d2c3;
+  padding-top: 35px;
+  margin-top: 35px;
+  animation: revealSection 0.5s ease;
+}
+
+.gift-section h3 {
+  font-family: 'Playfair Display', serif;
+  color: #123d2e;
+  font-size: 29px;
+  font-weight: 500;
+  margin: 15px 0;
+}
+
+.gift-section > p {
+  color: #68766e;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.interest-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.remove-interest {
+  border: 1px solid #d8d2c3;
+  background: transparent;
+  color: #a33d3d;
+  border-radius: 5px;
+  min-width: 40px;
+  height: 45px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.add-interest {
+  width: 100%;
+  border: 1px dashed #b89a58;
+  background: transparent;
+  border-radius: 5px;
+  padding: 14px;
+  color: #123d2e;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-interest:hover {
+  background: #eee8d9;
+}
+
+.gift-section .interest-counter {
+  text-align: right;
+  font-size: 11px;
+  margin: 12px 0;
+}
+
+.rsvp-submit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: #123d2e;
+  border: 1px solid #123d2e;
+  color: #e8c77d;
+  padding: 19px 24px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 30px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.rsvp-submit:hover {
+  background: #24523c;
+  box-shadow: 0 8px 20px #123d2e25;
+  transform: translateY(-2px);
+}
+
+.rsvp-privacy {
+  text-align: center;
+  color: #7b847b;
+  font-size: 11px;
+  line-height: 1.8;
+  margin-top: 22px;
+}
+
+.rsvp-message {
+  background: #eee8d9;
+  padding: 15px;
+  color: #123d2e;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.rsvp-deadline {
+  text-align: center;
+  color: #d6b46b;
+  padding: 45px 20px 0;
+}
+
+.rsvp-deadline p {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin: 12px 0;
+}
+
+.rsvp-deadline h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 500;
+}
+
+@keyframes revealSection {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .rsvp-form {
+    padding: 28px 22px;
+  }
+
+  .rsvp-hero {
+    padding: 60px 20px 40px;
+  }
+
+  .rsvp-form h2 {
+    font-size: 30px;
+  }
+
+  .rsvp-field input,
+  .rsvp-field select {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gift-section {
+    animation: none;
+  }
+}
+/* LUXURY RSVP TYPOGRAPHY */
+
+.rsvp-page {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.rsvp-hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(60px, 9vw, 110px);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -2px;
+}
+
+.rsvp-hero h1 span {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.25em;
+  font-weight: 400;
+  font-style: normal;
+  color: #e8c77d;
+}
+
+.rsvp-hero .eyebrow {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  letter-spacing: 5px;
+  font-weight: 500;
+}
+
+.rsvp-hero p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+.rsvp-form h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.gift-section h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+  font-weight: 600;
+}
+
+.rsvp-field label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+.rsvp-field input,
+.rsvp-field select {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+}
+
+.rsvp-submit {
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.rsvp-deadline h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+}
+
+@media (max-width: 600px) {
+  .rsvp-hero h1 {
+    font-size: 60px;
+  }
+
+  .rsvp-form h2 {
+    font-size: 38px;
+  }
+
+  .rsvp-hero p {
+    font-size: 20px;
+  }
+}
+.rsvp-page {
+  font-family: var(--font-form), sans-serif;
+}
+
+.rsvp-hero h1 {
+  font-family: var(--font-elegant), serif;
+  font-size: clamp(60px, 9vw, 110px);
+  font-weight: 500;
+}
+
+.rsvp-hero h1 span {
+  font-family: var(--font-invitation), cursive;
+  font-weight: 400;
+  font-size: 1.3em;
+  color: #e8c77d;
+}
+
+.rsvp-form h2,
+.gift-section h3,
+.rsvp-deadline h3,
+.rsvp-hero p {
+  font-family: var(--font-elegant), serif;
+}
+
+.rsvp-field input,
+.rsvp-field select,
+.rsvp-field label,
+.rsvp-submit {
+  font-family: var(--font-form), sans-serif;
+}
+.rsvp-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.rsvp-message {
+  animation: revealSection 0.5s ease;
+}
+
+/* ========================================
+   LUXURY EMERALD — RSVP THEME
+   ======================================== */
+
+.rsvp-page {
+  --emerald-dark: #061d17;
+  --emerald: #103d30;
+  --emerald-card: #0d2b22;
+  --champagne: #d4b477;
+  --antique-gold: #a38a59;
+  --ivory: #f9f4e8;
+  --muted-text: #a8bdb0;
+
+  min-height: 100vh;
+  background: var(--emerald-dark);
+  color: var(--ivory);
+}
+
+/* Navigation */
+
+.rsvp-page .navbar {
+  background: #061d17;
+  border-bottom: 1px solid #d4b47730;
+}
+
+.rsvp-page .brand,
+.rsvp-page .nav-link {
+  color: var(--champagne);
+}
+
+/* Invitation hero */
+
+.rsvp-hero {
+  position: relative;
+  background:
+    radial-gradient(
+      ellipse at top,
+      #1b4936 0%,
+      #0b2b21 40%,
+      #061d17 80%
+    );
+  padding: 100px 20px 65px;
+  color: var(--ivory);
+}
+
+.rsvp-hero .eyebrow {
+  color: var(--champagne);
+  letter-spacing: 4px;
+}
+
+.rsvp-hero h1 {
+  color: var(--ivory);
+}
+
+.rsvp-hero h1 span {
+  color: var(--champagne);
+  text-shadow: 0 0 40px #d4b47725;
+}
+
+.rsvp-hero p {
+  color: #c1d1c6;
+}
+
+.rsvp-divider {
+  color: var(--champagne);
+}
+
+.rsvp-divider span {
+  background: var(--antique-gold);
+}
+
+/* Luxury form card */
+
+.rsvp-form {
+  position: relative;
+  background: linear-gradient(
+    145deg,
+    #12382c,
+    #0d2b22 55%,
+    #09231b
+  );
+
+  border: 1px solid #a38a5980;
+  border-radius: 5px;
+
+  box-shadow:
+    0 30px 80px #00000045,
+    inset 0 0 50px #00000010;
+}
+
+.rsvp-eyebrow {
+  color: var(--champagne);
+  letter-spacing: 3px;
+}
+
+.rsvp-form h2,
+.gift-section h3 {
+  color: var(--ivory);
+}
+
+.rsvp-description,
+.gift-section > p {
+  color: var(--muted-text);
+}
+
+/* Form fields */
+
+.rsvp-field label {
+  color: var(--champagne);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.rsvp-field input,
+.rsvp-field select {
+  background: #061d17;
+  border: 1px solid #a38a5955;
+  border-radius: 4px;
+  color: var(--ivory);
+  padding: 17px;
+  transition: all 0.3s ease;
+  color-scheme: dark;
+}
+
+.rsvp-field input::placeholder {
+  color: #82988b;
+}
+
+.rsvp-field input:focus,
+.rsvp-field select:focus {
+  border-color: var(--champagne);
+  box-shadow: 0 0 0 3px #d4b47712;
+  background: #09271e;
+}
+
+.rsvp-field select option {
+  background: #0d2b22;
+  color: var(--ivory);
+}
+
+.rsvp-field small {
+  color: #91a99a;
+}
+
+/* Secret Santa section */
+
+.gift-section {
+  border-top: 1px solid #a38a5940;
+}
+
+.add-interest {
+  background: #d4b47705;
+  border: 1px dashed #a38a5980;
+  color: var(--champagne);
+  border-radius: 4px;
+  padding: 16px;
+}
+
+.add-interest:hover {
+  background: #d4b47715;
+  border-color: var(--champagne);
+}
+
+.remove-interest {
+  background: transparent;
+  border: 1px solid #a38a5955;
+  color: var(--champagne);
+}
+
+.remove-interest:hover {
+  background: #d4b47715;
+}
+
+.gift-section .interest-counter {
+  color: #91a99a;
+}
+
+/* Champagne gold submit button */
+
+.rsvp-submit {
+  background: linear-gradient(
+    110deg,
+    #b99a60,
+    #e5ca91 50%,
+    #c5a66d
+  );
+
+  border: 1px solid #e5ca91;
+  border-radius: 4px;
+  color: #061d17;
+  font-weight: 600;
+  padding: 20px 24px;
+  box-shadow: 0 6px 25px #00000025;
+}
+
+.rsvp-submit:hover {
+  background: linear-gradient(
+    110deg,
+    #c9ac73,
+    #f1dba8 50%,
+    #d4b477
+  );
+
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px #d4b47725;
+}
+
+.rsvp-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Elegant confirmation message */
+
+.rsvp-message-success {
+  background: #103d30;
+  border: 1px solid #a38a59;
+  color: var(--ivory);
+  padding: 30px 20px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.rsvp-success-icon {
+  border: 1px solid var(--champagne);
+  color: var(--champagne);
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 18px;
+}
+
+.rsvp-message-success p {
+  color: var(--ivory);
+  font-family: var(--font-elegant), serif;
+  font-size: 25px;
+  line-height: 1.5;
+}
+
+/* Muted burgundy error message */
+
+.rsvp-message-error {
+  background: #35221f;
+  border: 1px solid #986b55;
+  color: #e8c9b8;
+  border-radius: 4px;
+  padding: 18px;
+}
+
+/* Additional details */
+
+.rsvp-return {
+  color: var(--champagne);
+}
+
+.rsvp-return:hover {
+  color: var(--ivory);
+}
+
+.rsvp-privacy {
+  color: #91a99a;
+}
+
+.rsvp-deadline {
+  color: var(--champagne);
+}
+
+.rsvp-deadline h3 {
+  color: var(--ivory);
+  font-size: 32px;
+}
+
+.rsvp-page footer {
+  background: #04150f;
+  color: #a38a59;
+  border-top: 1px solid #a38a5930;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+  .rsvp-hero {
+    padding: 65px 20px 45px;
+  }
+
+  .rsvp-form {
+    padding: 30px 22px;
+  }
+
+  .rsvp-field input,
+  .rsvp-field select {
+    font-size: 16px;
+  }
+
+  .rsvp-message-success p {
+    font-size: 22px;
+  }
+}
+
+/* Potluck — Elegant Cursive Typography */
+
+.feast-invitation h1,
+.feast-invitation h1 span,
+.feast-portion h2,
+.feast-script,
+.feast-form-heading h2,
+.feast-closing h2 {
+  font-family: var(--font-invitation), cursive;
+  font-weight: 400;
+  color: #d4b477;
+}
+
+.feast-invitation h1 {
+  font-size: clamp(60px, 10vw, 115px);
+  line-height: 1.15;
+}
+
+.feast-invitation h1 span {
+  font-size: 1.05em;
+}
+
+.feast-portion h2,
+.feast-script,
+.feast-form-heading h2 {
+  font-size: clamp(42px, 7vw, 65px);
+  line-height: 1.3;
+  margin: 20px 0;
+}
+
+.feast-drinks {
+  padding: 35px 10px;
+}
+
+.byod-label {
+  display: inline-block;
+  color: #d4b477;
+  font-size: 13px;
+  letter-spacing: 6px;
+  padding: 15px 35px;
+  margin: 15px 0;
+  border-top: 1px solid #a38a5970;
+  border-bottom: 1px solid #a38a5970;
+}
+
+.feast-portion p {
+  font-family: var(--font-elegant), serif;
+  font-size: 23px;
+  line-height: 1.8;
+}
+
+.feast-form .rsvp-message p {
+  font-family: var(--font-invitation), cursive;
+  font-size: 34px;
+  line-height: 1.4;
+}
+
+#contribute {
+  scroll-margin-top: 35px;
+}
+
+@media (max-width: 600px) {
+  .feast-invitation h1 {
+    font-size: 55px;
+  }
+
+  .feast-script,
+  .feast-portion h2,
+  .feast-form-heading h2 {
+    font-size: 43px;
+  }
+
+  .feast-portion p {
+    font-size: 20px;
+  }
+}
